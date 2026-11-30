@@ -28,7 +28,7 @@ jobs:
       version: ${{ steps.resolve.outputs.version }}
       assets: ${{ steps.resolve.outputs.assets }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7.0.1
         with:
           ref: main
       - name: Resolve ECP release
@@ -114,7 +114,7 @@ jobs:
     if: needs.resolve-release.outputs.found == 'true'
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7.0.1
         with:
           ref: winget
           path: winget-templates
